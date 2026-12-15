@@ -1,0 +1,10 @@
+DOLICRÂNE — version installable Android (PWA)
+
+Cette archive est une application web installable (PWA), pas un APK compilé.
+Pour l'installer sur Android :
+1. Héberger le contenu de ce dossier sur un site HTTPS.
+2. Ouvrir l'adresse dans Chrome sur Android.
+3. Menu ⋮ > Installer l'application (ou Ajouter à l'écran d'accueil).
+
+La compilation d'un véritable APK nécessite Android SDK + Gradle/Android Studio, absents de l'environnement de création utilisé ici.
+Les données sont stockées localement dans le navigateur/appareil. L'export/import JSON permet de transférer les notes, mais il n'y a pas encore de synchronisation automatique entre membres.
